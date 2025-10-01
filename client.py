@@ -1,6 +1,7 @@
 import requests
 
-SERVER_URL = "https://phyllis-burriest-pamella.ngrok-free.dev"  
+SERVER_URL = "https://rpc-python-backend-production.up.railway.app"
+
 def rpc_call(endpoint, payload):
     try:
         response = requests.post(f"{SERVER_URL}/{endpoint}", json=payload, timeout=2)
