@@ -3,9 +3,8 @@ import time
 import requests
 from vector_clock import ClockRelation, VectorClock
 
-# SERVER_URL = "https://rpc-python-backend-production.up.railway.app"
-SERVER_URL = "http://localhost:8080"
-
+ SERVER_URL = "https://rpc-python-backend-production.up.railway.app"
+# SERVER_URL = "http://localhost:8080"
 
 class Client:
     def __init__(self, client_id: str):
